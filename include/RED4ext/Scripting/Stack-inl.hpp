@@ -4,6 +4,8 @@
 #include <RED4ext/Scripting/Stack.hpp>
 #endif
 
+#include <bit>
+
 #include <RED4ext/Addresses.hpp>
 #include <RED4ext/Relocation.hpp>
 
